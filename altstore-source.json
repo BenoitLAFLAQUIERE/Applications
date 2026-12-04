@@ -1,0 +1,35 @@
+{
+  "name": "Applications de Benoît",
+  "identifier": "io.github.benoitlaflaquiere.applications",
+  "sourceURL": "https://raw.githubusercontent.com/BenoitLAFLAQUIERE/applications/main/altstore-source.json",
+  "news": [],
+  "apps": [
+    {
+      "bundleIdentifier": "fr.monstudio.studioApp",
+      "versions": [
+        {
+          "version": "0.1.6",
+          "buildVersion": "7",
+          "date": "2026-12-04",
+          "localizedDescription": "iOS : création correcte de la source SideStore au premier passage",
+          "downloadURL": "https://github.com/BenoitLAFLAQUIERE/applications/releases/download/studio-v0.1.6/studio.ipa",
+          "size": 8578327,
+          "minOSVersion": "13.0"
+        }
+      ],
+      "name": "Studio",
+      "developerName": "Benoît",
+      "subtitle": "Enregistrement et montage multipiste",
+      "localizedDescription": "Enregistrez, importez, calez et mixez vos sons sur plusieurs pistes, puis exportez le résultat.",
+      "iconURL": "https://github.com/BenoitLAFLAQUIERE/applications/releases/download/studio-v0.1.6/studio-icon.png",
+      "tintColor": "4F8EF7",
+      "category": "entertainment",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Studio utilise le micro pour enregistrer vos pistes."
+        }
+      }
+    }
+  ]
+}
