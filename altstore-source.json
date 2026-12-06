@@ -8,6 +8,15 @@
       "bundleIdentifier": "fr.monstudio.studioApp",
       "versions": [
         {
+          "version": "0.1.7",
+          "buildVersion": "8",
+          "date": "2026-12-06",
+          "localizedDescription": "Retour au début suivi par l'écran, prise sans superposition, anti-écho",
+          "downloadURL": "https://github.com/BenoitLAFLAQUIERE/applications/releases/download/studio-v0.1.7/studio.ipa",
+          "size": 8580643,
+          "minOSVersion": "13.0"
+        },
+        {
           "version": "0.1.6",
           "buildVersion": "7",
           "date": "2026-12-04",
@@ -21,7 +30,7 @@
       "developerName": "Benoît",
       "subtitle": "Enregistrement et montage multipiste",
       "localizedDescription": "Enregistrez, importez, calez et mixez vos sons sur plusieurs pistes, puis exportez le résultat.",
-      "iconURL": "https://github.com/BenoitLAFLAQUIERE/applications/releases/download/studio-v0.1.6/studio-icon.png",
+      "iconURL": "https://github.com/BenoitLAFLAQUIERE/applications/releases/download/studio-v0.1.7/studio-icon.png",
       "tintColor": "4F8EF7",
       "category": "entertainment",
       "appPermissions": {
