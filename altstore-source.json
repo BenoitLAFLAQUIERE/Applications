@@ -8,6 +8,15 @@
       "bundleIdentifier": "fr.monstudio.studioApp",
       "versions": [
         {
+          "version": "0.1.8",
+          "buildVersion": "9",
+          "date": "2026-12-07",
+          "localizedDescription": "iPhone : partage du mixage corrigé, IPA copié dans Google Drive",
+          "downloadURL": "https://github.com/BenoitLAFLAQUIERE/applications/releases/download/studio-v0.1.8/studio.ipa",
+          "size": 8580988,
+          "minOSVersion": "13.0"
+        },
+        {
           "version": "0.1.7",
           "buildVersion": "8",
           "date": "2026-12-06",
@@ -30,7 +39,7 @@
       "developerName": "Benoît",
       "subtitle": "Enregistrement et montage multipiste",
       "localizedDescription": "Enregistrez, importez, calez et mixez vos sons sur plusieurs pistes, puis exportez le résultat.",
-      "iconURL": "https://github.com/BenoitLAFLAQUIERE/applications/releases/download/studio-v0.1.7/studio-icon.png",
+      "iconURL": "https://github.com/BenoitLAFLAQUIERE/applications/releases/download/studio-v0.1.8/studio-icon.png",
       "tintColor": "4F8EF7",
       "category": "entertainment",
       "appPermissions": {
